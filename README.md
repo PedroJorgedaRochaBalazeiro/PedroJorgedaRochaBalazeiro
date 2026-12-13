@@ -1,134 +1,88 @@
-<!--
-**PedroJorgedaRochaBalazeiro/PedroJorgedaRochaBalazeiro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
--->
+<div align="center">
 
-# 👋 Hi there! I’m Pedro Balazeiro  
-Thanks for visiting my profile 🙂
+<img src="./assets/header.svg" width="850" alt="Hi, I'm Pedro Balazeiro — MSc Computer & Informatics Engineering, FEUP" />
 
-🎓 I recently graduated with a **Master’s in Computer and Informatics Engineering** from the **Faculty of Engineering, University of Porto (FEUP)**.  
-💼 I’m currently looking for exciting opportunities to begin my professional journey in tech.
+<br/>
 
----
+<a href="https://www.linkedin.com/in/pedro-balazeiro"><img src="https://img.shields.io/badge/LinkedIn-0f262d?style=for-the-badge&logo=linkedin&logoColor=ff8a73" alt="LinkedIn" /></a>
+<img src="https://img.shields.io/badge/Porto-Portugal-0f262d?style=for-the-badge&labelColor=173842&color=c8432f" alt="Porto, Portugal" />
 
-## 📊 GitHub Statistics
+</div>
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=PedroJorgedaRochaBalazeiro&layout=compact)  
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=PedroJorgedaRochaBalazeiro&show_icons=true)
+### About me
 
----
+- 🎓 **MSc in Computer and Informatics Engineering** at the Faculty of Engineering, University of Porto (FEUP)
+- 💼 Currently working with **data, SQL and reporting**
+- 🧠 Interested in data analysis, machine learning and computer vision
+- 🤾 I love handball, and sports in general
 
-## 🧠 Academic Projects
+### Tech I use
 
-### 📊 Data Analysis and Integration (5th year) — Grade: 13/20  
-**Project:** Private repository — *Billionaires Data Analysis*  
-Developed a project focused on the **integration and analysis of data about billionaires**, exploring data cleaning, transformation, and visualization techniques to uncover insights about global wealth distribution and correlations between variables.  
-**Languages & Tools:** SQL, Python.
+<div align="center">
 
----
+<img src="https://skillicons.dev/icons?i=py,mysql,postgres,js,ts,react,vue,nodejs,cpp,java,haskell,opencv,docker,githubactions,git&perline=8" alt="Python, MySQL, PostgreSQL, JavaScript, TypeScript, React, Vue, Node.js, C++, Java, Haskell, OpenCV, Docker, GitHub Actions, Git" />
 
-### 🏅 Leadership Skills Development (5th year) — Grade: 18/20  
-**Project:** Interviewing leading figures.  
-Focused on developing **key leadership competencies**, including team management, effective communication, conflict resolution, and strategic decision-making in professional and academic contexts.  
-**Languages & Tools:** Soft Skills, Leadership Methodologies, Team Collaboration  
+</div>
 
----
+### GitHub stats
 
-### 🧪 Modelling and Simulation (5th year) — Grade: 18/20  
-**Project:** [Highway Environment Simulation](https://github.com/zearaujo11/highway-env/)  
-Using a **high-fidelity simulation environment** for modeling and testing intelligent transportation systems, focusing on vehicle interactions, traffic dynamics, and scenario-based testing.  
-**Languages & Tools:** Highway-env, Python, Simulation Frameworks, Traffic Modeling. 
+<div align="center">
 
----
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=PedroJorgedaRochaBalazeiro&show_icons=true&hide_border=true&bg_color=0f262d&title_color=ff8a73&text_color=bfe0e7&icon_color=ff6a50" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PedroJorgedaRochaBalazeiro&layout=compact&hide_border=true&bg_color=0f262d&title_color=ff8a73&text_color=bfe0e7" alt="Top languages" />
 
-### 📑 Dissertation Planning (5th year) — Grade: 18/20  
-**Project:** N/A  
-Focused on **learning the fundamentals of academic research and dissertation preparation**, including topic selection, literature review, research methodology, and project planning.  
-**Languages & Tools:** Research Methods, Academic Writing, Project Planning 
+<img src="https://streak-stats.demolab.com?user=PedroJorgedaRochaBalazeiro&hide_border=true&background=0F262D&ring=FF6A50&fire=FF6A50&currStreakNum=FFFFFF&currStreakLabel=FF8A73&sideNums=FFFFFF&sideLabels=BFE0E7&dates=7FA9B3&stroke=173842" alt="GitHub streak" />
 
----
+</div>
 
-### 🤖 Intelligent Robotics (5th year) — Grade: 17/20  
-**Projects:**  
-- **Private Repository:** First assignment — Developed a **robot that follows walls and avoids obstacles** using **ROS2** and **Webots**.  
-- [Duckmobile Project](https://github.com/RubenViana/duckmobile): Second assignment — Real robot in duckietown.  
+### Featured projects
 
-**Languages & Tools:** ROS2, Webots, Robotics Algorithms.  
+| Project | What it does | Tools |
+|---|---|---|
+| [**WNBA playoff prediction**](https://github.com/PedroJorgedaRochaBalazeiro/AC) | Predicts whether a WNBA team qualifies for the playoffs from historical data | Python, scikit-learn, Pandas |
+| [**LEGO piece detection**](https://github.com/PedroJorgedaRochaBalazeiro/VC) | Detects and classifies LEGO pieces with image processing | Python, OpenCV, NumPy |
+| [**Magic Ring**](https://github.com/RubenViana/Magic-Ring) | Wearable ring that controls system volume with gestures | C++, Python |
+| [**3D interactive graphics**](https://github.com/RubenViana/SGI) | Real-time WebGL scene with lighting, textures and cameras | JavaScript, WebGL |
 
----
+### Academic projects
 
-### 🎛️ Advanced Topics in Interaction and Multimedia (5th year) — Grade: 17/20  
-**Project:** [Magic Ring – Volume Control](https://github.com/RubenViana/Magic-Ring)  
-Developed a **wearable ring** that allows users to control system volume through intuitive gestures.
-**Languages & Tools:** C++, Python, Gesture Recognition, Wearable Interfaces
+<details>
+<summary><strong>5th year</strong></summary>
 
----
+<br/>
 
-### 🎯 Machine Learning (4th year) — Grade: 17/20  
-**Project:** [Predicting WNBA Playoff Qualification](https://github.com/PedroJorgedaRochaBalazeiro/AC)  
-This project focuses on a **predictive data mining case study**, aiming to determine whether a **Women’s National Basketball Association (WNBA)** team will qualify for the playoffs based on historical performance data and extracted insights.  
-**Languages & Tools:** Python, Scikit-learn, Pandas, NumPy, Matplotlib, Jupyter Notebook  
+| Course | Project | Grade | Tools |
+|---|---|:-:|---|
+| Data Analysis and Integration | Billionaires data analysis *(private)*: cleaning, transforming and visualising data on global wealth | 13 | SQL, Python |
+| Leadership Skills Development | Interviews with leading figures on team management, communication and decision-making | 18 | Soft skills |
+| Modelling and Simulation | [Highway environment simulation](https://github.com/zearaujo11/highway-env/): vehicle interactions and traffic scenarios | 18 | Python, highway-env |
+| Dissertation Planning | Research fundamentals: topic selection, literature review, methodology | 18 | Research methods |
+| Intelligent Robotics | Wall-following, obstacle-avoiding robot *(private)* and the [Duckmobile](https://github.com/RubenViana/duckmobile) real robot in Duckietown | 17 | ROS2, Webots |
+| Advanced Topics in Interaction and Multimedia | [Magic Ring](https://github.com/RubenViana/Magic-Ring): gesture volume control wearable | 17 | C++, Python |
 
----
+</details>
 
-### 💻 Large Scale Software Development (4th year) — Grade: 15/20  and Project Management Laboratory (4th year) - Grade 16/20. 
-**Project:** Private repository (Full-stack applications)  
-Developed a **large-scale full-stack software system**, emphasizing software architecture, scalability, modular design, and collaborative development practices.  
-**Languages & Tools:** JavaScript, TypeScript, React, Node.js, Express, PostgreSQL, Docker, GitHub Actions.  
+<details>
+<summary><strong>4th year</strong></summary>
 
----
+<br/>
 
-### 🔍 Information Processing and Retrieval (4th year) — Grade: 15/20  
-**Project:** [Information Retrieval System](https://github.com/RubenViana/PRI_proj)  
-Focused on **information retrieval, data indexing, and search relevance ranking**. About wines.  
-**Languages & Tools:** Python, JavaScript, TeX, Shell, HTML, CSS.
+| Course | Project | Grade | Tools |
+|---|---|:-:|---|
+| Machine Learning | [WNBA playoff prediction](https://github.com/PedroJorgedaRochaBalazeiro/AC) | 17 | Python, scikit-learn, Pandas, NumPy |
+| Large Scale Software Development + Project Management Lab | Large-scale full-stack system *(private)* | 15 / 16 | TypeScript, React, Node.js, PostgreSQL, Docker |
+| Information Processing and Retrieval | [Wine search engine](https://github.com/RubenViana/PRI_proj): indexing and relevance ranking | 15 | Python, JavaScript |
+| Large Scale Distributed Systems | [Cloud shopping lists](https://github.com/RubenViana/SDLE_proj): fault-tolerant sync across nodes | 15 | Java |
+| Interactive Graphics Systems | [3D interactive graphics](https://github.com/RubenViana/SGI) | 18 | JavaScript, WebGL |
+| Software Systems Architecture | [Architecture simulation](https://github.com/PedroJorgedaRochaBalazeiro/ASSO): architectural patterns | 17 | C++ |
+| Non-Relational Databases | *Illuminarte* *(private)*: graph-based web system linking content, reviews and creators | 13 | OrientDB, Python, Vue |
+| Enterprise Management and Entrepreneurship | [Business planning platform](https://github.com/PedroJorgedaRochaBalazeiro/GEE) | 15 | Business modelling |
+| Computer Vision | [LEGO piece detection](https://github.com/jlcrodrigues/feup-vc) ([my copy](https://github.com/PedroJorgedaRochaBalazeiro/VC)) | 15 | Python, OpenCV |
 
----
+</details>
 
-### ☁️ Large Scale Distributed Systems (4th year) — Grade: 15/20  
-**Project:** [Cloud-Based Shopping Lists](https://github.com/RubenViana/SDLE_proj) 
-Developed a **distributed cloud application** for managing shopping lists with a focus on scalability, fault tolerance, and efficient data synchronization across nodes.  
-**Languages & Tools:** Java, Distributed Systems, Cloud Computing Concepts.  
+<br/>
 
----
-
-### 🧩 Interactive Graphics Systems (4th year) — Grade: 18/20  
-**Project:** [3D Interactive Graphics Application](https://github.com/RubenViana/SGI)  
-Developed an **interactive 3D graphics system** using **WebGL** for real-time rendering, focusing on lighting, textures, and camera manipulation techniques.  
-**Languages & Tools:** JavaScript, C/C++, WebGL  
-
----
-
-### 🏗️ Software Systems Architecture (4th year) — Grade: 17/20  
-**Project:** [Software Architecture Simulation](https://github.com/PedroJorgedaRochaBalazeiro/ASSO)  
-Applying architectural patterns and principles.  
-**Languages & Tools:** C++.  
-
----
-
-### 🗃️ Non-Relational Databases (4th year) — Grade: —  13/20
-**Project:** *Illuminarte* (Private repository)  
-This project focuses on the study and application of **OrientDB**, a leading **graph database system**. The goal was to explore complex relationships within data and leverage them for meaningful insights.  
-
-**Illuminarte** is a **web system** that connects different sources of content with the people involved in creating them. By harnessing the power of OrientDB, it enables users to explore rich relationships between content, reviews, and creators.  
-
-**Languages & Tools:** Python, Vue, JavaScript, TypeScript, Shell, Cypher.
-
---- 
-
-### 💼 Enterprise Management and Entrepreneurship (4th year) — Grade: 15/20  
-**Project:** [Business and Enterprise Planning Platform](https://github.com/PedroJorgedaRochaBalazeiro/GEE)  
-Discussions about: Business Modeling, Project Management, Web Technologies.
-
----
-
-### 📷 Computer Vision (4th year) — Grade: 15/20  
-**Project:** [Lego Piece Detection](https://github.com/jlcrodrigues/feup-vc) | [Personal Repository](https://github.com/PedroJorgedaRochaBalazeiro/VC)  
-Developed a **computer vision system** capable of detecting and classifying **LEGO pieces** using image processing and pattern recognition techniques.  
-**Languages & Tools:** Python, OpenCV, NumPy, Image Processing, Feature Extraction.
-
----
-
-
-
-📫 **How to reach me:** [LinkedIn](https://www.linkedin.com/in/pedro-balazeiro)  
-⚡ **Fun fact:** I love handball, and sports in general!
+<div align="center">
+<sub>Thanks for visiting 🙂</sub>
+</div>
